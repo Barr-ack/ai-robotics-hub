@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Applications — The Future of AI & Robotics</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="index.html" class="nav-logo">AI<span>.</span>ROBO</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about-ai.html">About AI</a></li>
+      <li><a href="robotics.html">Robotics</a></li>
+      <li><a href="applications.html" class="active">Applications</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-toggle" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+  <div class="page-hero" style="max-width:none;">
+    <div class="page-hero-content">
+      <span class="page-hero-num">// PAGE 04 — REAL-WORLD APPLICATIONS</span>
+      <h1>AI & Robotics <span>Applied</span></h1>
+      <p class="page-hero-desc">Where theory meets reality — transformative deployments reshaping industries, saving lives, and solving the hardest problems.</p>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- IMAGE SHOWCASE TOP -->
+  <section>
+    <span class="section-tag">// 00 — Visual Overview</span>
+    <h2>Applications Across Industries</h2>
+    <div class="image-grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
+      <div>
+        <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&q=80" alt="Healthcare AI">
+        <div class="image-grid-caption">Healthcare — AI Diagnostics</div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1574943320219-553eb213f72d?w=600&q=80" alt="Agriculture Drone">
+        <div class="image-grid-caption">Agriculture — Precision Farming</div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80" alt="Smart Security">
+        <div class="image-grid-caption">Security — Smart Surveillance</div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1446776858070-70c3d5ed6758?w=600&q=80" alt="Space Exploration">
+        <div class="image-grid-caption">Space — Autonomous Exploration</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- INTERACTIVE APP SHOWCASE -->
+  <section>
+    <span class="section-tag">// 01 — Explore by Domain</span>
+    <h2>Industry Applications</h2>
+    <p class="section-intro">Five sectors leading the AI and robotics transformation — each fundamentally altered by intelligent systems.</p>
+
+    <div class="app-showcase" style="margin-top:3rem;">
+      <div class="app-list">
+        <div class="app-list-item active" onclick="showApp('healthcare', this)">
+          <span class="dot"></span> Healthcare
+        </div>
+        <div class="app-list-item" onclick="showApp('agriculture', this)">
+          <span class="dot"></span> Agriculture
+        </div>
+        <div class="app-list-item" onclick="showApp('security', this)">
+          <span class="dot"></span> Security
+        </div>
+        <div class="app-list-item" onclick="showApp('smarthome', this)">
+          <span class="dot"></span> Smart Homes
+        </div>
+        <div class="app-list-item" onclick="showApp('space', this)">
+          <span class="dot"></span> Space
+        </div>
+      </div>
+
+      <div class="app-detail">
+        <div id="content-healthcare">
+          <h3>Healthcare & Medicine</h3>
+          <p>AI and robotics are transforming healthcare from diagnosis to surgery to patient care. Machine learning models analyze medical imaging with greater accuracy than specialists in many domains. Robotic surgical systems enable procedures with micron-level precision through tiny incisions.</p>
+          <p>Predictive AI monitors ICU patients and alerts clinicians before deterioration becomes critical. Drug discovery AI has compressed timelines from decades to years. Robotic rehabilitation systems provide consistent, tireless physical therapy for stroke and injury recovery.</p>
+          <div class="app-features">
+            <div class="app-feature">AI cancer detection in radiology</div>
+            <div class="app-feature">Robotic surgery (Da Vinci System)</div>
+            <div class="app-feature">Drug discovery acceleration</div>
+            <div class="app-feature">ICU patient monitoring AI</div>
+            <div class="app-feature">Robotic rehabilitation systems</div>
+            <div class="app-feature">Personalized treatment planning</div>
+          </div>
+        </div>
+        <div id="content-agriculture" style="display:none">
+          <h3>Precision Agriculture</h3>
+          <p>AI-driven precision agriculture is feeding the world more efficiently. Satellite and drone imagery analyzed by machine learning identifies crop stress, disease, and nutrient deficiencies at the individual plant level. Autonomous tractors driven by GPS and AI plant, fertilize, and harvest with zero overlap waste.</p>
+          <p>Robotic crop pickers operate 24/7 in controlled environments. AI weather models optimize irrigation scheduling. Predictive analytics guide farmers on planting decisions that maximize yield while minimizing environmental impact.</p>
+          <div class="app-features">
+            <div class="app-feature">Autonomous tractors & harvesters</div>
+            <div class="app-feature">Drone crop monitoring</div>
+            <div class="app-feature">AI disease detection</div>
+            <div class="app-feature">Precision irrigation systems</div>
+            <div class="app-feature">Robotic fruit picking</div>
+            <div class="app-feature">Yield prediction models</div>
+          </div>
+        </div>
+        <div id="content-security" style="display:none">
+          <h3>Security & Surveillance</h3>
+          <p>AI-powered security systems process video feeds in real time, detecting threats faster than any human operator. Computer vision identifies suspicious behavior, unattended bags, and perimeter breaches — triggering instant alerts. Facial recognition identifies persons of interest in dense crowds.</p>
+          <p>Autonomous security robots patrol facilities after hours. AI systems analyze cyber threats and block attacks milliseconds after detection. Biometric authentication powered by deep learning has made passwords nearly obsolete in high-security environments.</p>
+          <div class="app-features">
+            <div class="app-feature">Computer vision surveillance</div>
+            <div class="app-feature">Autonomous patrol robots</div>
+            <div class="app-feature">Cyber threat detection AI</div>
+            <div class="app-feature">Facial recognition systems</div>
+            <div class="app-feature">Predictive threat analytics</div>
+            <div class="app-feature">Biometric authentication</div>
+          </div>
+        </div>
+        <div id="content-smarthome" style="display:none">
+          <h3>Smart Homes & Cities</h3>
+          <p>AI-powered smart home ecosystems learn occupant preferences and optimize comfort, security, and energy use automatically. Voice assistants control everything from lighting to thermostats. Energy management AI reduces household consumption by 20–30%.</p>
+          <p>At city scale, AI traffic management reduces congestion by coordinating signal timing in real time. Predictive maintenance AI monitors infrastructure and schedules repairs before failures occur. Smart grid AI balances electricity demand with renewable supply dynamically.</p>
+          <div class="app-features">
+            <div class="app-feature">AI home energy management</div>
+            <div class="app-feature">Voice assistant control</div>
+            <div class="app-feature">Smart traffic management</div>
+            <div class="app-feature">Predictive city maintenance</div>
+            <div class="app-feature">Computer vision doorbells</div>
+            <div class="app-feature">Smart grid optimization</div>
+          </div>
+        </div>
+        <div id="content-space" style="display:none">
+          <h3>Space Exploration</h3>
+          <p>AI and robotics are humanity's vanguard in space — operating in environments forever beyond unprotected human presence. NASA's Perseverance rover uses onboard AI to autonomously navigate Mars' treacherous terrain, selecting scientifically valuable targets without waiting for Earth instructions.</p>
+          <p>AI analyzes telescope data to detect exoplanet signatures and gravitational wave events in real time. Robotic arms assemble structures in orbit. Autonomous spacecraft perform orbital maneuvers without ground contact.</p>
+          <div class="app-features">
+            <div class="app-feature">Autonomous Mars rovers</div>
+            <div class="app-feature">Exoplanet detection AI</div>
+            <div class="app-feature">Orbital robotics assembly</div>
+            <div class="app-feature">Autonomous spacecraft navigation</div>
+            <div class="app-feature">AI rocket design optimization</div>
+            <div class="app-feature">Space debris tracking</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- HEALTHCARE FEATURE -->
+  <div class="feature-split">
+    <div>
+      <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800&q=80" alt="AI in Healthcare" class="feature-img">
+    </div>
+    <div class="feature-text">
+      <span class="tag">// Healthcare Deep Dive</span>
+      <h2>AI Transforming Medicine</h2>
+      <p>The healthcare sector has seen the most dramatic impact of AI and robotics. Algorithms trained on millions of patient records can now predict sepsis 6 hours before clinical symptoms appear, giving doctors a critical window for intervention.</p>
+      <p>AI pathology systems analyze tissue samples in seconds. Robotic dispensing systems in pharmacies eliminate medication errors. Virtual health assistants monitor chronic disease patients continuously between doctor visits — flagging concerning trends automatically.</p>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- SPACE FEATURE -->
+  <div class="feature-split reverse">
+    <div>
+      <img src="https://images.unsplash.com/photo-1446776858070-70c3d5ed6758?w=800&q=80" alt="Space Robotics" class="feature-img">
+    </div>
+    <div class="feature-text">
+      <span class="tag">// Space Exploration</span>
+      <h2>Robots at the Edge of the Universe</h2>
+      <p>Space robots operate billions of miles from Earth with zero possibility of human intervention. They must make all decisions autonomously — navigating hazardous terrain, choosing scientific targets, and managing their own power and thermal systems.</p>
+      <p>The James Webb Space Telescope uses AI to autonomously manage its complex mirror alignment and observation scheduling. Robotic arms on the International Space Station perform maintenance tasks that previously required dangerous spacewalks.</p>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- METRICS -->
+  <section>
+    <span class="section-tag">// 02 — Impact Metrics</span>
+    <h2>By the Numbers</h2>
+    <div class="types-grid">
+      <article class="type-item">
+        <span class="type-num" style="font-size:2.5rem;">94%</span>
+        <h3>Accuracy in Cancer Detection</h3>
+        <p>AI radiology systems detect certain cancers with 94% accuracy — surpassing human radiologist performance in controlled studies.</p>
+      </article>
+      <article class="type-item">
+        <span class="type-num" style="font-size:2.5rem;">30%</span>
+        <h3>Reduction in Food Waste</h3>
+        <p>Precision agriculture AI reduces crop losses through better monitoring, earlier intervention, and optimized supply chain management.</p>
+      </article>
+      <article class="type-item">
+        <span class="type-num" style="font-size:2.5rem;">70%</span>
+        <h3>Cost Reduction in Automation</h3>
+        <p>Industrial robots reduce manufacturing costs by up to 70% in labor-intensive processes while improving consistency and quality.</p>
+      </article>
+      <article class="type-item">
+        <span class="type-num" style="font-size:2.5rem;">25%</span>
+        <h3>Energy Savings via Smart AI</h3>
+        <p>AI building management systems reduce energy consumption by 25% through predictive HVAC, lighting, and power management.</p>
+      </article>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- EMERGING FRONTIERS -->
+  <section>
+    <span class="section-tag">// 03 — Emerging Frontiers</span>
+    <h2>The Next Wave</h2>
+    <p class="section-intro">Applications that will define the next decade of AI and robotics deployment.</p>
+    <div class="cards-grid">
+      <article class="card">
+        <span class="card-icon"></span>
+        <h3>Synthetic Biology</h3>
+        <p>AI designs novel proteins and genetic sequences. Robotic lab automation runs experiments 100x faster than human researchers, compressing drug discovery from 12 years to 2.</p>
+      </article>
+      <article class="card">
+        <span class="card-icon"></span>
+        <h3>Digital Twins</h3>
+        <p>AI creates virtual replicas of physical systems — from individual jet engines to entire cities — allowing predictive simulation and optimization without real-world experimentation.</p>
+      </article>
+      <article class="card">
+        <span class="card-icon"></span>
+        <h3>Energy Systems</h3>
+        <p>AI optimizes power grids incorporating millions of distributed solar, wind, and storage assets in real time — making the transition to 100% renewable energy operationally feasible.</p>
+      </article>
+      <article class="card">
+        <span class="card-icon"></span>
+        <h3>Construction Robotics</h3>
+        <p>Bricklaying robots, 3D-printing construction systems, and AI project managers are beginning to transform one of the world's oldest and most labor-intensive industries.</p>
+      </article>
+      <article class="card">
+        <span class="card-icon"></span>
+        <h3>Adaptive Education</h3>
+        <p>AI tutoring systems personalize learning paths for every student, identifying gaps and adapting difficulty in real time — potentially ending the one-size-fits-all model of education.</p>
+      </article>
+      <article class="card">
+        <span class="card-icon"></span>
+        <h3>Legal & Compliance</h3>
+        <p>AI reviews contracts, predicts litigation outcomes, and monitors regulatory compliance in real time. Robotic process automation handles routine legal documentation at massive scale.</p>
+      </article>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">AI<span>.</span>ROBO</a>
+        <p>Exploring the convergence of artificial intelligence and robotics — charting the course of humanity's technological future.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about-ai.html">About AI</a></li>
+          <li><a href="robotics.html">Robotics</a></li>
+          <li><a href="applications.html">Applications</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Sectors</h4>
+        <ul>
+          <li><a href="#">Healthcare</a></li>
+          <li><a href="#">Agriculture</a></li>
+          <li><a href="#">Security</a></li>
+          <li><a href="#">Space</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#">Research</a></li>
+          <li><a href="#">Case Studies</a></li>
+          <li><a href="#">Newsletter</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+    </div>
+  </div>
+</footer>
+
+<script>
+function toggleNav() { document.getElementById('navLinks').classList.toggle('open'); }
+
+function showApp(id, el) {
+  document.querySelectorAll('.app-list-item').forEach(i => i.classList.remove('active'));
+  el.classList.add('active');
+  ['healthcare','agriculture','security','smarthome','space'].forEach(s => {
+    document.getElementById('content-' + s).style.display = s === id ? 'block' : 'none';
+  });
+}
+</script>
+</body>
+</html>
